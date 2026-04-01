@@ -1,0 +1,239 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portal de Convênios - Cadastro de Convênio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#003366",
+              "on-error-container": "#93000a",
+              "primary-fixed": "#d5e3ff",
+              "on-tertiary-fixed-variant": "#723610",
+              "primary": "#001e40",
+              "on-tertiary-container": "#d8885c",
+              "error-container": "#ffdad6",
+              "secondary": "#13677b",
+              "on-background": "#191c1e",
+              "inverse-primary": "#a7c8ff",
+              "surface-container-low": "#f2f4f6",
+              "on-primary-fixed": "#001b3c",
+              "inverse-surface": "#2d3133",
+              "surface-bright": "#f8f9fb",
+              "surface-tint": "#3a5f94",
+              "tertiary": "#381300",
+              "surface-dim": "#d8dadc",
+              "on-secondary-container": "#18697e",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed-variant": "#1f477b",
+              "on-primary-container": "#799dd6",
+              "error": "#ba1a1a",
+              "tertiary-container": "#592300",
+              "on-tertiary": "#ffffff",
+              "surface-variant": "#e0e3e5",
+              "on-error": "#ffffff",
+              "inverse-on-surface": "#eff1f3",
+              "background": "#f8f9fb",
+              "outline-variant": "#c3c6d1",
+              "outline": "#737780",
+              "primary-fixed-dim": "#a7c8ff",
+              "surface-container-high": "#e6e8ea",
+              "secondary-fixed-dim": "#8bd1e8",
+              "on-surface-variant": "#43474f",
+              "on-secondary-fixed": "#001f27",
+              "surface-container-highest": "#e0e3e5",
+              "on-surface": "#191c1e",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed": "#ffdbca",
+              "on-tertiary-fixed": "#341100",
+              "surface-container": "#eceef0",
+              "surface": "#f8f9fb",
+              "secondary-fixed": "#b2ebff",
+              "secondary-container": "#a1e7ff",
+              "on-secondary-fixed-variant": "#004e5f",
+              "tertiary-fixed-dim": "#ffb690",
+              "on-primary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<link rel="stylesheet" href="./viewport-1920.css"/>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-8 h-16 bg-[#f8f9fb]/80 dark:bg-slate-900/80 backdrop-blur-xl">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold text-[#001e40] dark:text-slate-50">Portal de Convênios</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-500 dark:text-slate-400 font-['Inter'] text-sm font-medium tracking-tight hover:bg-[#f2f4f6] dark:hover:bg-slate-800 transition-colors px-3 py-2 rounded-xl" href="#">Início</a>
+<a class="text-[#003366] dark:text-blue-400 font-bold font-['Inter'] text-sm tracking-tight px-3 py-2 rounded-xl" href="#">Convênios</a>
+<a class="text-slate-500 dark:text-slate-400 font-['Inter'] text-sm font-medium tracking-tight hover:bg-[#f2f4f6] dark:hover:bg-slate-800 transition-colors px-3 py-2 rounded-xl" href="#">Documentação</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="p-2 text-slate-500 hover:bg-[#f2f4f6] rounded-full transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-[#f2f4f6] rounded-full transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-[#003366] hover:bg-[#f2f4f6] rounded-full transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 max-w-6xl mx-auto px-6">
+<!-- Header & Stepper -->
+<div class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 min-h-[88px] mb-10">
+<div class="max-w-xl">
+<nav class="flex text-[10px] font-bold tracking-widest uppercase text-on-surface-variant/60 gap-2 mb-2">
+<span>Módulo de Formalização</span>
+<span>/</span>
+<span class="text-primary-container">Novo Processo</span>
+</nav>
+<h1 class="text-3xl font-semibold text-primary tracking-tight mb-2">Proponente</h1>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-low p-1.5 rounded-full px-4">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-secondary">Etapa 2 de 4</span>
+</div>
+</div>
+<div class="relative flex justify-between items-start mt-8 mb-10 min-h-[96px]">
+<div class="absolute top-5 left-0 w-full h-[2px] bg-surface-container-highest -z-10">
+<div class="h-full bg-primary w-[50%]"></div>
+</div>
+<div class="flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center ring-4 ring-white shadow-lg"><span class="material-symbols-outlined text-sm" data-icon="check" style="font-variation-settings: 'FILL' 1;">check</span></div>
+<span class="text-xs font-bold text-primary uppercase tracking-tighter">Controle e Vinculação</span>
+</div>
+<div class="flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold ring-4 ring-white shadow-lg">2</div>
+<span class="text-xs font-bold text-primary uppercase tracking-tighter">Partes Interessadas</span>
+</div>
+<div class="flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold ring-4 ring-white">3</div>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter opacity-50">Cronograma</span>
+</div>
+<div class="flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold ring-4 ring-white">4</div>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter opacity-50">Revisão Final</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<div class="lg:col-span-12 space-y-8">
+<!-- Search Bar Component -->
+<div class="w-full relative group">
+<div class="flex items-center bg-surface-container-lowest rounded-full shadow-[0px_12px_32px_rgba(25,28,30,0.06)] px-6 py-4 border border-transparent focus-within:border-secondary/30 transition-all duration-300">
+<span class="material-symbols-outlined text-outline mr-3" data-icon="search">search</span>
+<input class="flex-grow bg-transparent border-none focus:ring-0 text-on-surface placeholder:text-outline text-sm" data-proponente-search-input placeholder="Buscar Cadastro Base (Município, Entidade ou CNPJ)" type="text"/>
+<div class="flex items-center gap-2">
+<span class="h-6 w-[1px] bg-outline-variant/30"></span>
+<span class="text-[0.6875rem] font-bold text-outline px-2 uppercase tracking-tighter">Enter para buscar</span>
+</div>
+</div>
+</div>
+<!-- Result Card: Selected Entity -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_12px_32px_rgba(25,28,30,0.06)] border-l-4 border-primary" data-selected-proponente>
+<div class="p-8">
+<div class="flex justify-between items-start mb-6">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-xl bg-surface-container-low flex items-center justify-center overflow-hidden">
+<img alt="Brasão do Município" class="w-12 h-12 object-contain" data-alt="Official municipal coat of arms icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsuxO85HuNEECB81-mOtZJKY4WkotbL_E1_nCpVq8OI6DNXe1JE5TX4xHxecTOVUWKc8GZfkiycyWZceGHkyF0crEGq_y9-qoiUCeZgLJxFcczOX0AfuqxnFx4jc0nqDzcvrAEj7CC2lc6315k3j1tXxHotzp3QH5nxRSCo-aclxU4PgfY5aQklh9r9Aoy0AHxbpmNnM4Eg3G4V2c1TMn-1wA8moPJ4QU4canhaLXWkbO_KYgHhp9EaPbIj0v_BkDmZinnJSFwgcDt"/>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h2 class="text-lg font-bold text-primary">Prefeitura Municipal de Nova Esperança</h2>
+<span class="bg-secondary-container text-on-secondary-container text-[10px] px-2 py-0.5 rounded-full font-bold uppercase">Verificado</span>
+</div>
+<p class="text-sm font-medium text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="fingerprint">fingerprint</span>
+                                        CNPJ: 01.234.567/0001-89
+                                    </p>
+</div>
+</div>
+<button class="flex items-center gap-2 px-4 py-2 rounded-lg text-primary hover:bg-surface-container-low transition-colors text-sm font-semibold" data-clear-proponente>
+<span class="material-symbols-outlined text-sm" data-icon="swap_horiz">swap_horiz</span>
+                                Trocar Cadastro
+                            </button>
+</div>
+
+<div class="hidden mt-6 bg-surface-container-lowest rounded-xl shadow-[0px_12px_32px_rgba(25,28,30,0.06)]" data-proponente-results></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-6 border-t border-surface-container-high">
+<div class="space-y-4">
+<div>
+<label class="text-[0.6875rem] font-bold text-outline uppercase tracking-widest block mb-1">Endereço Sede</label>
+<p class="text-sm text-on-surface flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-base" data-icon="location_on">location_on</span>
+                                        Praça da Matriz, 150 - Centro<br/>Nova Esperança - PR, 87600-000
+                                    </p>
+</div>
+</div>
+<div class="space-y-4">
+<div>
+<label class="text-[0.6875rem] font-bold text-outline uppercase tracking-widest block mb-1">Representante Legal</label>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="person">person</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Dr. Ricardo Almeida Santos</p>
+<p class="text-[11px] text-on-surface-variant">Prefeito Municipal (Gestão 2021-2024)</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Info Alert -->
+<div class="mt-8 flex gap-3 p-4 bg-surface-container-low rounded-lg items-start">
+<span class="material-symbols-outlined text-secondary" data-icon="info">info</span>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                                Os dados acima foram recuperados automaticamente da base da Receita Federal e do Sistema Integrado de Gestão. Caso algum dado esteja desatualizado, o representante deverá atualizar o Cadastro Base antes de prosseguir.
+                            </p>
+</div>
+</div>
+</div>
+
+</div>
+</main>
+<!-- BottomNavBar -->
+<footer class="fixed bottom-0 left-0 w-full z-50 flex justify-end gap-4 items-center px-10 h-20 bg-white dark:bg-slate-950 border-t border-slate-100 dark:border-slate-800 shadow-[0px_-4px_20px_rgba(0,0,0,0.03)]">
+<!-- Action Buttons -->
+<button class="text-slate-600 dark:text-slate-400 px-6 py-3 font-semibold font-['Inter'] text-xs uppercase tracking-widest hover:bg-slate-50 transition-all flex items-center gap-2 active:opacity-80" data-process-save-draft>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_back">arrow_back</span>
+            Voltar
+        </button>
+<button class="text-slate-600 dark:text-slate-400 px-6 py-3 font-semibold font-['Inter'] text-xs uppercase tracking-widest hover:bg-slate-50 transition-all flex items-center gap-2 active:opacity-80">
+<span class="material-symbols-outlined text-sm" data-icon="save">save</span>
+            Salvar Rascunho
+        </button>
+<button class="bg-gradient-to-br from-[#001e40] to-[#003366] text-white rounded-lg px-8 py-3 shadow-md font-['Inter'] text-xs font-bold uppercase tracking-widest flex items-center gap-2 transition-all active:opacity-80" data-process-next>
+            Próximo Passo
+            <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</footer>
+<script src="./template-navigation.js?v=2"></script>
+<script type="module" src="./novo-processo-etapa-2.js"></script>
+</body></html>

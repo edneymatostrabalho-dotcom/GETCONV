@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Proponentes | GovFlow</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed": "#b2ebff",
+              "primary-container": "#003366",
+              "primary-fixed-dim": "#a7c8ff",
+              "on-tertiary": "#ffffff",
+              "on-error": "#ffffff",
+              "tertiary-container": "#592300",
+              "on-primary-container": "#799dd6",
+              "inverse-on-surface": "#eff1f3",
+              "on-secondary-fixed-variant": "#004e5f",
+              "outline-variant": "#c3c6d1",
+              "on-tertiary-fixed": "#341100",
+              "secondary-container": "#a1e7ff",
+              "surface-dim": "#d8dadc",
+              "on-secondary": "#ffffff",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-fixed": "#001f27",
+              "inverse-primary": "#a7c8ff",
+              "on-surface": "#191c1e",
+              "on-background": "#191c1e",
+              "error-container": "#ffdad6",
+              "surface-variant": "#e0e3e5",
+              "tertiary-fixed-dim": "#ffb690",
+              "primary-fixed": "#d5e3ff",
+              "primary": "#001e40",
+              "surface": "#f8f9fb",
+              "on-error-container": "#93000a",
+              "outline": "#737780",
+              "on-primary-fixed": "#001b3c",
+              "surface-tint": "#3a5f94",
+              "secondary-fixed-dim": "#8bd1e8",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "surface-container-highest": "#e0e3e5",
+              "tertiary": "#381300",
+              "on-tertiary-fixed-variant": "#723610",
+              "background": "#f8f9fb",
+              "on-primary-fixed-variant": "#1f477b",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#ffdbca",
+              "surface-container-high": "#e6e8ea",
+              "on-secondary-container": "#18697e",
+              "surface-bright": "#f8f9fb",
+              "on-tertiary-container": "#d8885c",
+              "inverse-surface": "#2d3133",
+              "on-surface-variant": "#43474f",
+              "surface-container": "#eceef0",
+              "secondary": "#13677b"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      body { font-family: 'Inter', sans-serif; }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        vertical-align: middle;
+      }
+      ::-webkit-scrollbar { width: 6px; height: 6px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: #c3c6d1; border-radius: 10px; }
+    </style>
+<link rel="stylesheet" href="./viewport-1920.css"/>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<aside class="h-screen w-64 fixed left-0 top-0 pt-6 bg-[#f2f4f6] border-r border-slate-200 z-40 flex flex-col p-4 font-inter text-sm font-medium overflow-x-hidden">
+<div class="px-2 mb-8">
+<div class="text-lg font-black text-[#001e40]">GovFlow</div>
+<div class="text-[10px] uppercase tracking-widest text-on-surface-variant/60 font-bold">Formalização</div>
+</div>
+<nav class="flex flex-col gap-y-1 flex-1 overflow-y-auto overflow-x-hidden no-scrollbar">
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-200/50 rounded-lg cursor-pointer active:opacity-80 transition-transform duration-200 hover:translate-x-1" href="painel.html">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Visão Geral</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-200/50 rounded-lg cursor-pointer active:opacity-80 transition-transform duration-200 hover:translate-x-1" href="novo-processo-etapa-1-vinculacao.html">
+<span class="material-symbols-outlined">add_circle</span>
+<span>Novo Processo</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-200/50 rounded-lg cursor-pointer active:opacity-80 transition-transform duration-200 hover:translate-x-1" href="tramitacoes.html">
+<span class="material-symbols-outlined">swap_horiz</span>
+<span>Tramitações</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 bg-white text-[#001e40] rounded-lg shadow-sm font-bold cursor-pointer active:opacity-80 transition-transform duration-200 hover:translate-x-1" href="proponentes.html">
+<span class="material-symbols-outlined">groups</span>
+<span>Proponentes</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-200/50 rounded-lg cursor-pointer active:opacity-80 transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">schedule</span>
+<span>Prazos</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-200/50 rounded-lg cursor-pointer active:opacity-80 transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">pending_actions</span>
+<span>Pendências</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-200/50 rounded-lg cursor-pointer active:opacity-80 transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">search</span>
+<span>Consulta Geral</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-200/50 rounded-lg cursor-pointer active:opacity-80 transition-transform duration-200 hover:translate-x-1" href="painel.html">
+<span class="material-symbols-outlined">analytics</span>
+<span>Painel Gerencial</span>
+</a>
+</nav>
+<div class="mt-auto pt-4 border-t border-slate-200 flex flex-col gap-y-1">
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-600 hover:bg-slate-200/50 rounded-lg cursor-pointer active:opacity-80 transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Configurações</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-error hover:bg-error-container/20 rounded-lg cursor-pointer active:opacity-80 transition-transform duration-200 hover:translate-x-1" href="index.html">
+<span class="material-symbols-outlined">logout</span>
+<span>Sair</span>
+</a>
+</div>
+</aside>
+
+<header class="fixed top-0 left-64 right-0 h-16 bg-[#f8f9fb]/80 backdrop-blur-md border-b border-slate-200/50 flex justify-between items-center px-8 z-30 shadow-sm transition-colors">
+<div class="flex items-center gap-6">
+<h1 class="text-xl font-bold tracking-tight text-[#001e40]">Proponentes</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex gap-2 mr-4 border-r border-slate-200 pr-4">
+<button class="p-2 text-slate-600 hover:bg-slate-100/50 rounded-full transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-600 hover:bg-slate-100/50 rounded-full transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<button class="p-2 text-slate-600 hover:bg-slate-100/50 rounded-full transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+<div class="flex items-center gap-3">
+<div class="text-right hidden sm:block">
+<p class="text-xs font-bold text-primary leading-none">Controladoria Geral</p>
+<p class="text-[10px] text-on-surface-variant font-medium uppercase tracking-tight">Administrador</p>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-white shadow-sm bg-slate-100 flex items-center justify-center text-[#003366]">
+<span class="material-symbols-outlined">account_circle</span>
+</div>
+</div>
+</div>
+</header>
+
+<main class="ml-64 pt-20 p-8 min-h-screen">
+<div class="max-w-none mx-auto">
+<div class="mb-8">
+<nav class="flex text-[10px] font-bold tracking-widest uppercase text-on-surface-variant/60 gap-2 mb-2">
+<span>Módulo de Formalização</span>
+<span>/</span>
+<span class="text-primary-container">Proponentes</span>
+</nav>
+<h2 class="text-3xl font-semibold text-primary tracking-tight">Proponentes</h2>
+<p class="text-on-surface-variant text-sm mt-1">Cadastre e consulte os proponentes do sistema com o mesmo padrão operacional da formalização.</p>
+</div>
+
+<section class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden border border-slate-200/40">
+<div class="px-6 py-4 bg-surface-container-high flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">apartment</span>
+<h3 class="text-sm font-bold text-primary tracking-tight">Tipo de Proponente</h3>
+</div>
+<div class="p-6 grid grid-cols-1 md:grid-cols-[minmax(0,360px)_1fr] gap-6 items-start">
+<div class="flex flex-col gap-1.5" data-control>
+<label class="text-[11px] font-bold text-on-surface-variant uppercase tracking-wider">Tipo de proponente <span class="text-error">*</span></label>
+<select class="bg-surface-container-low border-none rounded-lg text-sm focus:ring-secondary/30 shadow-sm h-11" data-proponente-type>
+<option value="">Selecione</option>
+<option value="prefeitura">Prefeitura</option>
+<option value="osc">Organização da Sociedade Civil (OSC)</option>
+</select>
+<p class="text-[11px] text-on-surface-variant leading-relaxed">A seleção define automaticamente os cartões e os campos específicos do cadastro.</p>
+<p class="mt-1 text-[11px] text-error hidden" data-field-error></p>
+</div>
+<div class="rounded-xl bg-surface-container-low p-4 border border-slate-200/50">
+<p class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Diretriz do Cadastro</p>
+<p class="text-sm text-on-surface-variant mt-2 leading-relaxed">Selecione o tipo do proponente para abrir o formulário correspondente. O cadastro é exibido em cartões verticais, com validações discretas, contatos adicionais e salvamento para carregamento posterior.</p>
+</div>
+</div>
+</section>
+
+<section class="mt-6 hidden" data-record-tools>
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden border border-slate-200/40">
+<div class="px-6 py-4 bg-surface-container-high flex items-center gap-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">manage_search</span>
+<h3 class="text-sm font-bold text-primary tracking-tight">Cadastros Salvos</h3>
+</div>
+</div>
+<div class="p-6 space-y-5">
+<div class="grid grid-cols-1 md:grid-cols-[minmax(0,360px)_1fr] gap-6 items-start">
+<div class="flex flex-col gap-1.5">
+<label class="text-[11px] font-bold text-on-surface-variant uppercase tracking-wider">Buscar proponente</label>
+<input class="bg-surface-container-low border-none rounded-lg text-sm focus:ring-secondary/30 shadow-sm h-11" placeholder="Pesquise por nome, CNPJ ou cidade..." type="text" data-record-search/>
+</div>
+<div class="rounded-xl bg-surface-container-low p-4 border border-slate-200/50">
+<p class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Consulta Rápida</p>
+<p class="text-sm text-on-surface-variant mt-2 leading-relaxed">Os proponentes salvos ficam disponíveis para carregamento futuro. Use a busca para localizar rapidamente um cadastro e continuar a edição.</p>
+</div>
+</div>
+<div class="space-y-3" data-record-list></div>
+</div>
+</div>
+</section>
+
+<div class="mt-6 space-y-6 hidden" data-proponente-dynamic></div>
+</div>
+</main>
+
+<div class="fixed right-6 top-24 hidden z-[70] min-w-[260px] rounded-xl bg-primary px-4 py-3 text-sm font-bold text-white shadow-xl" data-proponente-toast></div>
+
+<script type="module" src="./proponentes.js"></script>
+<script src="./template-navigation.js?v=2"></script>
+</body></html>

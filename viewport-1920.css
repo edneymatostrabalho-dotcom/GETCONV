@@ -1,0 +1,62 @@
+:root {
+  --design-width: 1920;
+  --design-height: 1080;
+  --scale-x: calc(100vw / var(--design-width));
+  --scale-y: calc(100vh / var(--design-height));
+  --ui-scale: min(1, var(--scale-x), var(--scale-y));
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+html {
+  font-size: calc(16px * var(--ui-scale));
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  zoom: var(--ui-scale);
+  min-height: calc(100vh / var(--ui-scale));
+  overflow-x: hidden;
+}
+
+@supports not (zoom: 1) {
+  body {
+    transform: scale(var(--ui-scale));
+    transform-origin: top left;
+    width: calc(100% / var(--ui-scale));
+    min-height: calc(100vh / var(--ui-scale));
+  }
+}
+
+main,
+section,
+header,
+aside,
+article,
+div {
+  box-sizing: border-box;
+}
+
+img,
+svg,
+canvas,
+video {
+  max-width: 100%;
+}
+
+table {
+  max-width: 100%;
+}
+
+.h-screen {
+  min-height: calc(100vh / var(--ui-scale)) !important;
+}
+
+.min-h-screen {
+  min-height: calc(100vh / var(--ui-scale)) !important;
+}
